@@ -1,0 +1,102 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet."
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "title": "Verbindungsart",
+                "menu_options": {
+                    "setup_serial": "Seriell",
+                    "setup_telnet": "Telnet",
+                    "setup_tcp": "TCP"
+                }
+            },
+            "setup_serial": {
+                "title": "Receiver mit serieller Verbindung",
+                "data": {
+                    "serial_port": "Serielle Schnittstelle"
+                },
+                "data_description": {
+                    "serial_port": "Serielle Schnittstelle, an die der NAD-Receiver angeschlossen ist."
+                }
+            },
+            "setup_telnet": {
+                "title": "Receiver mit Telnet-Verbindung",
+                "data": {
+                    "host": "Host",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "host": "Hostname oder IP-Adresse des NAD-Receivers.",
+                    "port": "Port für die Kommunikation mit dem Receiver. Bei Receivern mit eigenem Netzwerkanschluss ist 53 der Standardport. Bei einem Netzwerkadapter für serielle Geräte wie esp-link ist unter Umständen Port 23 erforderlich."
+                }
+            },
+            "setup_tcp": {
+                "title": "Receiver mit TCP-Verbindung",
+                "data": {
+                    "host": "Host"
+                },
+                "data_description": {
+                    "host": "Hostname oder IP-Adresse des NAD-Receivers."
+                }
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Lautstärkeeinstellungen",
+                "data": {
+                    "min_volume": "Minimale Lautstärke",
+                    "max_volume": "Maximale Lautstärke",
+                    "volume_step": "Schrittweite der Lautstärke"
+                },
+                "data_description": {
+                    "min_volume": "Untergrenze des Lautstärkereglers.",
+                    "max_volume": "Obergrenze des Lautstärkereglers.",
+                    "volume_step": "Betrag, um den sich die Lautstärke bei jedem Druck auf „Lauter“ oder „Leiser“ ändert."
+                }
+            },
+            "sources": {
+                "title": "Quellennamen",
+                "data": {
+                    "source_1": "Quelle 1",
+                    "source_2": "Quelle 2",
+                    "source_3": "Quelle 3",
+                    "source_4": "Quelle 4",
+                    "source_5": "Quelle 5",
+                    "source_6": "Quelle 6",
+                    "source_7": "Quelle 7",
+                    "source_8": "Quelle 8",
+                    "source_9": "Quelle 9",
+                    "source_10": "Quelle 10",
+                    "source_11": "Quelle 11",
+                    "source_12": "Quelle 12",
+                    "source_13": "Quelle 13",
+                    "source_14": "Quelle 14",
+                    "source_15": "Quelle 15",
+                    "1": "Quelle 1",
+                    "2": "Quelle 2",
+                    "3": "Quelle 3",
+                    "4": "Quelle 4",
+                    "5": "Quelle 5",
+                    "6": "Quelle 6",
+                    "7": "Quelle 7",
+                    "8": "Quelle 8",
+                    "9": "Quelle 9",
+                    "10": "Quelle 10",
+                    "11": "Quelle 11",
+                    "12": "Quelle 12",
+                    "13": "Quelle 13",
+                    "14": "Quelle 14",
+                    "15": "Quelle 15"
+                }
+            }
+        }
+    }
+}
